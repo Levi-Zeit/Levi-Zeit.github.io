@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zihao Zhu (朱梓豪) — Robotics, 3D Vision &amp; Dexterous Manipulation</title>
+  <meta name="description" content="Personal homepage of Zihao Zhu (朱梓豪), M.Sc. Candidate at Technical University of Munich (TUM). Research in 3D Vision, Real-to-Sim, Tactile-VLA Dexterous Manipulation, and Flow-Matching Control." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">Zihao Zhu <span class="brand-cn">朱梓豪</span></a>
+      <nav class="nav">
+        <a href="#highlights" data-en="Highlights" data-cn="精选项目">Highlights</a>
+        <a href="#publications" data-en="Publications" data-cn="论文与稿件">Publications</a>
+        <a href="#experience" data-en="Background" data-cn="教育与经历">Background</a>
+        <button id="lang-toggle" class="lang-btn" type="button" aria-label="Switch language">中文</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>
+          <span data-en="Zihao Zhu" data-cn="朱梓豪">Zihao Zhu</span>
+          <span class="subname" data-en="朱梓豪" data-cn="Zihao Zhu">朱梓豪</span>
+        </h1>
+        <p class="affiliation"
+           data-en="M.Sc. Candidate in Mechatronics, Robotics, and Biomechanical Engineering · Technical University of Munich (TUM)"
+           data-cn="慕尼黑工业大学（TUM）机电机器人硕士在读 · 博世中央研究院实习生">
+          M.Sc. Candidate in Mechatronics, Robotics, and Biomechanical Engineering · Technical University of Munich (TUM)
+        </p>
+        <p class="bio"
+           data-en="My research focuses on 3D vision, Real-to-Sim synthesis, dexterous manipulation with multimodal Tactile-VLA (VTLA) policies, and diffusion / flow-matching control for soft and dexterous robots. Previously, I earned my B.Sc. in Mechanical Engineering from Karlsruhe Institute of Technology (KIT) and Southeast University."
+           data-cn="研究方向涵盖三维视觉与手部网格重建、Real-to-Sim 数据合成与像素级 Mask 自动生成、融合触觉的多模态灵巧手操作策略（VTLA），以及面向软体与灵巧机器人的扩散与流匹配控制。本科毕业于卡尔斯鲁厄理工学院（KIT）与东南大学机械工程专业。">
+          My research focuses on 3D vision, Real-to-Sim synthesis, dexterous manipulation with multimodal Tactile-VLA (VTLA) policies, and diffusion / flow-matching control for soft and dexterous robots. Previously, I earned my B.Sc. in Mechanical Engineering from Karlsruhe Institute of Technology (KIT) and Southeast University.
+        </p>
+        <div class="links">
+          <a class="pill primary" href="cv/Zihao_Zhu_CV_EN.pdf" target="_blank" rel="noopener">CV (EN)</a>
+          <a class="pill primary" href="cv/Zihao_Zhu_CV_CN.pdf" target="_blank" rel="noopener">中文简历</a>
+          <a class="pill" href="cv/Zihao_Zhu_CV_Bilingual.pdf" target="_blank" rel="noopener" data-en="Bilingual CV" data-cn="中英合并简历">Bilingual CV</a>
+          <a class="pill" href="mailto:ge27yaj@mytum.de">ge27yaj@mytum.de</a>
+          <a class="pill" href="mailto:ssu474296930@gmail.com">ssu474296930@gmail.com</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/img/portrait.jpg" alt="Zihao Zhu portrait" />
+      </div>
+    </section>
+
+    <!-- Selected Research & Robotics Highlights -->
+    <section id="highlights" class="section">
+      <div class="section-head">
+        <h2 data-en="Selected Research &amp; Engineering Highlights" data-cn="精选科研与工程项目演示">Selected Research &amp; Engineering Highlights</h2>
+        <p class="section-sub"
+           data-en="Curated demos from my research projects and corporate research internships."
+           data-cn="精选自科研经历与博世中央研究院实习的核心项目与视频演示。">
+          Curated demos from my research projects and corporate research internships.
+        </p>
+      </div>
+
+      <!-- 1. SOMA Real-to-Sim & Direct Mask -->
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <span class="tag tag-cv" data-en="3D Vision · Real-to-Sim" data-cn="三维视觉 · Real-to-Sim">3D Vision · Real-to-Sim</span>
+            <h3 data-en="SOMA Real-to-Sim: Photorealistic 5-View Synthesis &amp; Direct 4-Cam Fisheye Masks"
+                data-cn="SOMA Real-to-Sim：五视角高保真合成与 4 路鱼眼像素级 Mask 直接输出">
+              SOMA Real-to-Sim: Photorealistic 5-View Synthesis &amp; Direct 4-Cam Fisheye Masks
+            </h3>
+          </div>
+          <span class="meta">Bosch Corporate Research · Nov 2026 – Present</span>
+        </div>
+        <p class="card-desc"
+           data-en="Built a glove motion-capture driven Real-to-Sim pipeline converting 4-camera fisheye headset recordings into photorealistic 5-view Blender OptiX renders with physical assembly workbenches, independent L/R 5-finger pinch calibration (surface gap 20–42 mm → 1.4–3.6 mm), and zero-annotation pixel-accurate 4-class KB4 fisheye segmentation masks (Left/Right Arm+Sleeve &amp; Glove) depth-occluded against scene geometry before fisheye reprojection."
+           data-cn="构建手套动捕驱动的 Real-to-Sim 数据增广管线：完成左右手独立五指捏合标定（表面间隙 20–42 mm → 1.4–3.6 mm）、物理碰撞装配工作台与 4K 手套/服饰五视角 OptiX 渲染；并可在 OpenGL 渲染管线中直接复用场景深度缓冲，在 KB4 鱼眼畸变前零标注输出 4 类像素级语义 Mask（左右臂/袖口与左右手套），严格保留工作台、零件与躯干遮挡。">
+          Built a glove motion-capture driven Real-to-Sim pipeline converting 4-camera fisheye headset recordings into photorealistic 5-view Blender OptiX renders with physical assembly workbenches, independent L/R 5-finger pinch calibration (surface gap 20–42 mm → 1.4–3.6 mm), and zero-annotation pixel-accurate 4-class KB4 fisheye segmentation masks (Left/Right Arm+Sleeve &amp; Glove) depth-occluded against scene geometry before fisheye reprojection.
+        </p>
+        <div class="video-grid two-col">
+          <figure class="video-box">
+            <video controls playsinline preload="metadata" poster="assets/posters/soma_direct_mask.jpg">
+              <source src="assets/videos/soma_direct_mask.mp4" type="video/mp4" />
+            </video>
+            <figcaption data-en="Zero-annotation 4-camera KB4 fisheye direct masks: Calibrated RGB (top), RGB + Overlay (mid), Pure depth-occluded 4-class GT Mask (bottom)."
+                        data-cn="零标注 4 路 KB4 鱼眼直接输出 Mask：标定 RGB（上）、RGB+Mask 叠加（中）、纯 4 类深度遮挡真值 Mask（下）。">
+              Zero-annotation 4-camera KB4 fisheye direct masks: Calibrated RGB (top), RGB + Overlay (mid), Pure depth-occluded 4-class GT Mask (bottom).
+            </figcaption>
+          </figure>
+          <figure class="video-box">
+            <video controls playsinline preload="metadata" poster="assets/posters/soma_factory_render.jpg">
+              <source src="assets/videos/soma_factory_render.mp4" type="video/mp4" />
+            </video>
+            <figcaption data-en="Photorealistic 5-view Blender OptiX synthesis with 4K baked tactile gloves, STEP shells, and physical factory workbench."
+                        data-cn="5 视角 Blender OptiX 高保真合成：4K 烘焙触觉手套、STEP 手背壳与物理碰撞工厂装配台。">
+              Photorealistic 5-view Blender OptiX synthesis with 4K baked tactile gloves, STEP shells, and physical factory workbench.
+            </figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- 2. Four-Camera Hand Tracking & SOMA Hand Mesh -->
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <span class="tag tag-cv" data-en="Multi-View 3D Hand Reconstruction" data-cn="四目三维手部重建与追踪">Multi-View 3D Hand Reconstruction</span>
+            <h3 data-en="Four-Camera Fusion Spatial Hand Tracking &amp; End-to-End SOMA Hand Mesh Reconstruction"
+                data-cn="四目融合空间手部追踪与端到端 SOMA 手部网格重建">
+              Four-Camera Fusion Spatial Hand Tracking &amp; End-to-End SOMA Hand Mesh Reconstruction
+            </h3>
+          </div>
+          <span class="meta">Bosch Corporate Research · Nov 2026 – Present</span>
+        </div>
+        <p class="card-desc"
+           data-en="Developed four-camera fisheye fusion models for real-time 3D spatial hand pose estimation (fused with gyroscope/IMU orientation for drift-free 3D trajectory tracking) and end-to-end multi-view SOMA hand mesh reconstruction (5.06 mm 4-view MPJPE; 4.96 mm on unseen recordings), quantized and deployed on edge BPU hardware."
+           data-cn="开发四目鱼眼融合模型，实现融合陀螺仪/IMU 姿态的实时空间三维手部追踪，以及端到端多视角 SOMA 手部网格重建（4 视角 MPJPE 5.06 mm，未见录制 4.96 mm），并完成端侧 BPU 量化部署。">
+          Developed four-camera fisheye fusion models for real-time 3D spatial hand pose estimation (fused with gyroscope/IMU orientation for drift-free 3D trajectory tracking) and end-to-end multi-view SOMA hand mesh reconstruction (5.06 mm 4-view MPJPE; 4.96 mm on unseen recordings), quantized and deployed on edge BPU hardware.
+        </p>
+        <div class="video-grid two-col">
+          <figure class="video-box">
+            <video controls playsinline preload="metadata" poster="assets/posters/hand_mesh_mv4.jpg">
+              <source src="assets/videos/hand_mesh_mv4.mp4" type="video/mp4" />
+            </video>
+            <figcaption data-en="End-to-end 4-view video-inference SOMA hand mesh reconstruction (MV4)."
+                        data-cn="端到端四目视频推理 SOMA 手部网格重建（MV4）。">
+              End-to-end 4-view video-inference SOMA hand mesh reconstruction (MV4).
+            </figcaption>
+          </figure>
+          <figure class="video-box">
+            <video controls playsinline preload="metadata" poster="assets/posters/hand_tracker_3d_gyro.jpg">
+              <source src="assets/videos/hand_tracker_3d_gyro.mp4" type="video/mp4" />
+            </video>
+            <figcaption data-en="Real-time 4-eye hand keypoint tracking fused with gyroscope in 3D world coordinates."
+                        data-cn="四目手部关键点追踪结合陀螺仪在三维空间坐标系中的实时运动演示。">
+              Real-time 4-eye hand keypoint tracking fused with gyroscope in 3D world coordinates.
+            </figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- 3. Multimodal VTLA & Dexterous Manipulation -->
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <span class="tag tag-rl" data-en="Dexterous Manipulation · VTLA" data-cn="灵巧手操作 · 多模态 VTLA">Dexterous Manipulation · VTLA</span>
+            <h3 data-en="Multimodal Tactile-VLA (VTLA) &amp; Real-Robot Two-Stage Dexterous Assembly"
+                data-cn="多模态触觉 VLA（VTLA）与真机灵巧手两阶段装配基准">
+              Multimodal Tactile-VLA (VTLA) &amp; Real-Robot Two-Stage Dexterous Assembly
+            </h3>
+          </div>
+          <span class="meta">Bosch Corporate Research · Jul 2026 – Oct 2026</span>
+        </div>
+        <p class="card-desc"
+           data-en="Built a multimodal robot data pipeline (teleoperation, IK, MuJoCo, tactile gloves) and benchmarked dexterous two-stage assembly policies (shell placement + battery insertion) on real bimanual arms with Wuji dexterous hands: extended π0.5 with tactile inputs for VTLA, developed OpenSora-based SoftRTCDiT (S1_radioft_B: 85% shell / 50% full two-stage success), and evaluated MolmoAct2 (53.6%), GR00T N1.7 (37.5%), and Spirit 1.8 (28.0%) with DAgger and online RL interfaces."
+           data-cn="搭建遥操作、逆运动学、MuJoCo 与触觉手套融合的多模态机器人数据管线，并在双臂 + 五指灵巧手真机两阶段装配（外壳放置 + 电池插装）上开展大规模策略基准测试：在 π0.5 中引入触觉模态构建 VTLA，自研基于 OpenSora 改造的 SoftRTCDiT（S1_radioft_B 外壳 85% / 两阶段全成 50%），并系统评测 MolmoAct2（53.6%）、GR00T N1.7（37.5%）、Spirit 1.8（28.0%）及 DAgger / 在线 RL 微调。">
+          Built a multimodal robot data pipeline (teleoperation, IK, MuJoCo, tactile gloves) and benchmarked dexterous two-stage assembly policies (shell placement + battery insertion) on real bimanual arms with Wuji dexterous hands: extended π0.5 with tactile inputs for VTLA, developed OpenSora-based SoftRTCDiT (S1_radioft_B: 85% shell / 50% full two-stage success), and evaluated MolmoAct2 (53.6%), GR00T N1.7 (37.5%), and Spirit 1.8 (28.0%) with DAgger and online RL interfaces.
+        </p>
+        <div class="video-grid two-col">
+          <figure class="video-box">
+            <video controls playsinline preload="metadata" poster="assets/posters/vtla_opensora_success.jpg">
+              <source src="assets/videos/vtla_opensora_success.mp4" type="video/mp4" />
+            </video>
+            <figcaption data-en="OpenSora SoftRTCDiT (S1_radioft_B) real-robot 3-camera SUCCESS rollout (Both 50% / Shell 85%)."
+                        data-cn="自研 OpenSora SoftRTCDiT（S1_radioft_B）真机三视角成功回放（两阶段 50% / 外壳 85%）。">
+              OpenSora SoftRTCDiT (S1_radioft_B) real-robot 3-camera SUCCESS rollout (Both 50% / Shell 85%).
+            </figcaption>
+          </figure>
+          <figure class="video-box">
+            <video controls playsinline preload="metadata" poster="assets/posters/vtla_molmoact2_success.jpg">
+              <source src="assets/videos/vtla_molmoact2_success.mp4" type="video/mp4" />
+            </video>
+            <figcaption data-en="MolmoAct2 FFT real-robot 3-camera SUCCESS rollout (53.6% full two-stage success)."
+                        data-cn="MolmoAct2 FFT 真机三视角成功回放（两阶段全成成功率 53.6%）。">
+              MolmoAct2 FFT real-robot 3-camera SUCCESS rollout (53.6% full two-stage success).
+            </figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- 4. Soft Robotic Manipulation (ICASSP) -->
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <span class="tag tag-paper" data-en="ICASSP Manuscript · Soft Robotics" data-cn="ICASSP 论文 · 软体机器人">ICASSP Manuscript · Soft Robotics</span>
+            <h3 data-en="Boundary-Aware Rectified Flow for Stage-Wise Soft Robotic Manipulation"
+                data-cn="面向分阶段软体机器人操作的边界感知 Rectified Flow">
+              Boundary-Aware Rectified Flow for Stage-Wise Soft Robotic Manipulation
+            </h3>
+          </div>
+          <span class="meta">TUM · Dec 2025 – Jul 2026</span>
+        </div>
+        <p class="card-desc"
+           data-en="Developed a flow-matching / rectified-flow policy for stage-wise soft robotic grasp-to-throw manipulation with visual feedback in MuJoCo. Designed action anchoring and boundary losses at stage transitions and trained a critic to rank candidate control trajectories, validated through systematic MuJoCo experiments and ablations."
+           data-cn="面向 MuJoCo 软体机器人分阶段抓取—投掷任务，提出融合视觉反馈的边界感知 Rectified Flow 策略；在阶段交接处设计动作锚定与边界损失，并训练 Critic 对候选控制轨迹进行评分筛选，通过系统消融实验验证了阶段衔接与轨迹筛选的有效性。">
+          Developed a flow-matching / rectified-flow policy for stage-wise soft robotic grasp-to-throw manipulation with visual feedback in MuJoCo. Designed action anchoring and boundary losses at stage transitions and trained a critic to rank candidate control trajectories, validated through systematic MuJoCo experiments and ablations.
+        </p>
+        <div class="video-grid one-col">
+          <figure class="video-box">
+            <video controls playsinline preload="metadata" poster="assets/posters/soft_robot_staged.jpg">
+              <source src="assets/videos/soft_robot_staged.mp4" type="video/mp4" />
+            </video>
+            <figcaption data-en="Image-conditioned stage-wise soft robotic grasp-to-throw execution in MuJoCo."
+                        data-cn="MuJoCo 中基于图像条件的分阶段软体机器人抓取—投掷闭环执行演示。">
+              Image-conditioned stage-wise soft robotic grasp-to-throw execution in MuJoCo.
+            </figcaption>
+          </figure>
+        </div>
+      </article>
+    </section>
+
+    <!-- Publications & Manuscripts -->
+    <section id="publications" class="section">
+      <div class="section-head">
+        <h2 data-en="Publications &amp; Manuscripts" data-cn="论文与在审稿件">Publications &amp; Manuscripts</h2>
+      </div>
+
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <span class="tag tag-paper" data-en="CVPR 2027 Submission (Revised)" data-cn="CVPR 2027 投稿修订稿">CVPR 2027 Submission (Revised)</span>
+            <h3 data-en="ArchaeoRestore: 3D Archeological Restoration via Text-Guided Video Generation"
+                data-cn="ArchaeoRestore：文本引导视频生成的三维文物修复">
+              ArchaeoRestore: 3D Archeological Restoration via Text-Guided Video Generation
+            </h3>
+          </div>
+          <span class="meta">Munich, Germany · Apr 2026 – Nov 2026</span>
+        </div>
+        <p class="card-desc"
+           data-en="Combined text-guided video restoration with Evidence-Anchored Lifting to jointly repair 3D geometry and texture while preserving intact surfaces. Built ArchaeoPairs with damaged-intact pairs, rendered videos, text descriptions, and damage masks, benchmarking image-based, direct shape-generation, and video-based methods across intact, damaged, and missing regions."
+           data-cn="结合文本引导的视频修复与 Evidence-Anchored Lifting，联合修复受损文物的三维几何与纹理并保留完整表面；构建包含受损/完整配对样本、渲染视频、文本描述与损伤掩码的 ArchaeoPairs 数据集，并在完整、受损与缺失区域全面对比图像到三维、直接三维生成与视频方法。">
+          Combined text-guided video restoration with Evidence-Anchored Lifting to jointly repair 3D geometry and texture while preserving intact surfaces. Built ArchaeoPairs with damaged-intact pairs, rendered videos, text descriptions, and damage masks, benchmarking image-based, direct shape-generation, and video-based methods across intact, damaged, and missing regions.
+        </p>
+        <figure class="img-box">
+          <img src="assets/img/archaeorestore_qual.jpg" alt="ArchaeoRestore qualitative 3D restoration comparison" loading="lazy" />
+          <figcaption data-en="Qualitative comparison of 3D shaded geometry and surface normals across degraded input, text/image/reference completions, and complete ground truth."
+                      data-cn="三维文物修复定性对比：受损输入、不同条件补全结果与完整真值的几何阴影与法线可视化。">
+            Qualitative comparison of 3D shaded geometry and surface normals across degraded input, text/image/reference completions, and complete ground truth.
+          </figcaption>
+        </figure>
+      </article>
+
+      <article class="card compact">
+        <div class="card-header">
+          <div>
+            <span class="tag tag-paper" data-en="ICASSP Manuscript" data-cn="ICASSP 论文稿件">ICASSP Manuscript</span>
+            <h3 data-en="ReliablePoint: Support-Composition Propagation for Non-Parametric Point Cloud Classification"
+                data-cn="ReliablePoint：基于支持组成传播的非参数点云分类">
+              ReliablePoint: Support-Composition Propagation for Non-Parametric Point Cloud Classification
+            </h3>
+          </div>
+          <span class="meta">Xiamen, China · Jun 2026 – Sep 2026</span>
+        </div>
+        <p class="card-desc"
+           data-en="Propagated support-composition states to preserve represented point counts and radial distributions through hierarchical downsampling. Combined global and marked sliced-quantile readouts with geometric responses, demonstrating improved robustness under point cloud corruptions across multiple fixed encoders."
+           data-cn="在逐层降采样中传播支持组成状态以保留代表点集数量与径向分布信息；结合全局读出与带组成标记的切片分位数读出融合几何响应，在点云扰动下显著提升鲁棒性并验证对多种固定编码器的通用性。">
+          Propagated support-composition states to preserve represented point counts and radial distributions through hierarchical downsampling. Combined global and marked sliced-quantile readouts with geometric responses, demonstrating improved robustness under point cloud corruptions across multiple fixed encoders.
+        </p>
+      </article>
+    </section>
+
+    <!-- Education & Skills -->
+    <section id="experience" class="section">
+      <div class="section-head">
+        <h2 data-en="Education &amp; Skills" data-cn="教育背景与技能">Education &amp; Skills</h2>
+      </div>
+      <div class="two-pane">
+        <div class="card compact">
+          <h3 data-en="Education" data-cn="教育背景">Education</h3>
+          <ul class="timeline">
+            <li>
+              <div class="tl-top">
+                <strong data-en="Technical University of Munich (TUM)" data-cn="慕尼黑工业大学（TUM）">Technical University of Munich (TUM)</strong>
+                <span>Oct 2023 – Present</span>
+              </div>
+              <div class="tl-sub" data-en="M.Sc. Mechatronics, Robotics, and Biomechanical Engineering · Munich, Germany"
+                   data-cn="硕士：机电机器人 · 德国慕尼黑">M.Sc. Mechatronics, Robotics, and Biomechanical Engineering · Munich, Germany</div>
+            </li>
+            <li>
+              <div class="tl-top">
+                <strong data-en="Karlsruhe Institute of Technology (KIT)" data-cn="卡尔斯鲁厄理工学院（KIT）">Karlsruhe Institute of Technology (KIT)</strong>
+                <span>Oct 2018 – Sep 2023</span>
+              </div>
+              <div class="tl-sub" data-en="B.Sc. Mechanical Engineering (Thesis GPA 1.3) · Karlsruhe, Germany"
+                   data-cn="学士：机械工程（毕业论文 GPA 1.3）· 德国卡尔斯鲁厄">B.Sc. Mechanical Engineering (Thesis GPA 1.3) · Karlsruhe, Germany</div>
+            </li>
+            <li>
+              <div class="tl-top">
+                <strong data-en="Southeast University" data-cn="东南大学">Southeast University</strong>
+                <span>Sep 2015 – Jul 2018</span>
+              </div>
+              <div class="tl-sub" data-en="B.Sc. Mechanical Engineering · Jiangsu, China"
+                   data-cn="学士：机械工程 · 中国江苏">B.Sc. Mechanical Engineering · Jiangsu, China</div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="card compact">
+          <h3 data-en="Skills &amp; Languages" data-cn="技能与语言">Skills &amp; Languages</h3>
+          <ul class="skills-list">
+            <li><strong data-en="ML &amp; Robotics:" data-cn="机器学习与机器人：">ML &amp; Robotics:</strong> Python, C++, Java, PyTorch, Diffusion Models, Rectified Flow, Sequence Modeling, MuJoCo</li>
+            <li><strong data-en="Simulation &amp; CAD:" data-cn="仿真与 CAD：">Simulation &amp; CAD:</strong> Blender, ANSYS, Siemens NX, Creo, SolidWorks, nTop</li>
+            <li><strong data-en="Languages:" data-cn="语言能力：">Languages:</strong> <span data-en="English (Fluent), German (DSH 3), Chinese (Native)" data-cn="英语（流利）、德语（DSH 3）、中文（母语）">English (Fluent), German (DSH 3), Chinese (Native)</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© 2026 Zihao Zhu (朱梓豪)</span>
+      <span>·</span>
+      <a href="mailto:ge27yaj@mytum.de">ge27yaj@mytum.de</a>
+      <span>·</span>
+      <a href="cv/Zihao_Zhu_CV_Bilingual.pdf" target="_blank" rel="noopener">CV</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
