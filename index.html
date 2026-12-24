@@ -220,16 +220,28 @@
         <h3 data-en="Bimanual teleoperation in MuJoCo" data-cn="MuJoCo 双臂与灵巧手遥操作">Bimanual teleoperation in MuJoCo</h3>
         <p class="card-desc" data-en="I mapped Quest wrist poses to two seven-axis arms using inverse kinematics and retargeted Manus glove motion to BrainCo hands. In MuJoCo, I could change the arm mounting angle and check both end-effector paths before running a demonstration."
            data-cn="我通过逆运动学将 Quest 腕部位姿映射到两条七轴机械臂，并将 Manus 手套动作重定向到 BrainCo 灵巧手。在 MuJoCo 中可以调整机械臂安装角度，在采集示教前检查双臂末端轨迹。">I mapped Quest wrist poses to two seven-axis arms using inverse kinematics and retargeted Manus glove motion to BrainCo hands. In MuJoCo, I could change the arm mounting angle and check both end-effector paths before running a demonstration.</p>
+        <figure class="img-box">
+          <img src="assets/img/bimanual.png" alt="Left and right simulated arms with dotted wrist paths" loading="lazy" />
+          <figcaption data-en="Schematic: the two arms follow separate wrist paths while the fingers mirror glove motion." data-cn="双臂遥操作示意图：左右臂分别跟随腕部轨迹，手指跟随手套动作。">Schematic: the two arms follow separate wrist paths while the fingers mirror glove motion.</figcaption>
+        </figure>
       </article>
       <article class="card compact" id="data-studio">
         <h3 data-en="Data Studio and demonstration review" data-cn="Data Studio 与示教数据质检">Data Studio and demonstration review</h3>
         <p class="card-desc" data-en="I built a browser interface for guided glove capture, live 3D hand visualization, playback and export. For robot learning, I also developed tools to replay multimodal recordings, inspect subtask boundaries and review demonstrations excluded from training."
            data-cn="我开发了网页端手套采集工具，支持动作引导、实时三维手部显示、回放和导出。针对机器人学习数据，我还开发了多模态录制回放、子任务边界检查和训练集剔除样本复核工具。">I built a browser interface for guided glove capture, live 3D hand visualization, playback and export. For robot learning, I also developed tools to replay multimodal recordings, inspect subtask boundaries and review demonstrations excluded from training.</p>
+        <figure class="img-box">
+          <img src="assets/img/review.png" alt="Hand skeleton, playback timeline and demonstration review queue" loading="lazy" />
+          <figcaption data-en="Workflow illustration: capture hand motion, replay a segment and flag demonstrations for review." data-cn="流程示意图：采集手部动作、回放片段、标记需要复核的示教样本。">Workflow illustration: capture hand motion, replay a segment and flag demonstrations for review.</figcaption>
+        </figure>
       </article>
       <article class="card compact" id="glove-model">
         <h3 data-en="From STEP geometry to an articulated SOMA glove" data-cn="从 STEP 工程模型到 SOMA 手套骨骼绑定">From STEP geometry to an articulated SOMA glove</h3>
         <p class="card-desc" data-en="I converted the rigid back shell from STEP to a mesh with CadQuery and Open CASCADE, then attached it to the hand rig in Blender. The shell moves with the wrist while the knitted glove follows individual finger joints."
            data-cn="我用 CadQuery 和 Open CASCADE 将手背外壳的 STEP 模型转换为网格，再在 Blender 中绑定到手部骨骼。外壳随手腕刚性运动，针织手套则随各指关节变形。">I converted the rigid back shell from STEP to a mesh with CadQuery and Open CASCADE, then attached it to the hand rig in Blender. The shell moves with the wrist while the knitted glove follows individual finger joints.</p>
+        <figure class="img-box">
+          <img src="assets/posters/soma_factory_render.jpg" alt="Four fisheye views and one external view of the animated gloves at a workbench" loading="lazy" />
+          <figcaption data-en="SOMA render: four headset views and an external view show the gloves during assembly." data-cn="SOMA 渲染画面：四路头戴相机与一个外部视角展示装配中的手套。">SOMA render: four headset views and an external view show the gloves during assembly.</figcaption>
+        </figure>
       </article>
     </section>
 
@@ -280,6 +292,10 @@
            data-cn="在逐层降采样中传播支持组成状态以保留代表点集数量与径向分布信息；结合全局读出与带组成标记的切片分位数读出融合几何响应，在点云扰动下显著提升鲁棒性并验证对多种固定编码器的通用性。">
           Propagated support-composition states to preserve represented point counts and radial distributions through hierarchical downsampling. Combined global and marked sliced-quantile readouts with geometric responses, demonstrating improved robustness under point cloud corruptions across multiple fixed encoders.
         </p>
+        <figure class="img-box">
+          <img src="assets/img/support.png" alt="Dense point cloud, sampled points and their local neighborhoods" loading="lazy" />
+          <figcaption data-en="Concept diagram: each retained point represents a neighborhood with its own point count and radial distribution." data-cn="原理示意图：降采样后，每个保留点代表一个邻域，并记录该邻域的点数和径向分布。">Concept diagram: each retained point represents a neighborhood with its own point count and radial distribution.</figcaption>
+        </figure>
       </article>
     </section>
 
